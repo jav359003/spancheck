@@ -1,0 +1,19 @@
+[project]
+name = "spancheck"
+version = "0.1.0"
+description = "Strict citation verification for document AI answers. No dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Javin Ahuja" }]
+keywords = ["rag", "evaluation", "citations", "grounding", "hallucination"]
+
+[project.scripts]
+spancheck = "spancheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["spancheck*"]

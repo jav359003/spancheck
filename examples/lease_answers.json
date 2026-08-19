@@ -1,0 +1,60 @@
+[
+  {
+    "id": "late-fee-verbatim",
+    "answer": "Tenant owes \"a late charge in the amount of five percent (5%) of the monthly rent\" when rent arrives more than five days late.",
+    "sources": [
+      "12. LATE CHARGES. If any installment of Rent is not received by Landlord within five (5) days after the due date, Tenant shall pay a late charge in the amount of five percent (5%) of the monthly rent, together with a fee of $35.00 for any check returned for insufficient funds."
+    ]
+  },
+  {
+    "id": "late-fee-paraphrased",
+    "answer": "The lease provides for \"a late fee equal to 5 percent of the monthly rental amount\" after the grace period.",
+    "sources": [
+      "12. LATE CHARGES. If any installment of Rent is not received by Landlord within five (5) days after the due date, Tenant shall pay a late charge in the amount of five percent (5%) of the monthly rent, together with a fee of $35.00 for any check returned for insufficient funds."
+    ]
+  },
+  {
+    "id": "returned-check-wrong-figure",
+    "answer": "The returned check fee is $50.00, per \"a fee of $35.00 for any check returned for insufficient funds.\"",
+    "sources": [
+      "12. LATE CHARGES. If any installment of Rent is not received by Landlord within five (5) days after the due date, Tenant shall pay a late charge in the amount of five percent (5%) of the monthly rent, together with a fee of $35.00 for any check returned for insufficient funds."
+    ]
+  },
+  {
+    "id": "security-deposit-no-quote",
+    "answer": "The security deposit is two months' rent and must be returned within 45 days of move-out.",
+    "sources": [
+      "8. SECURITY DEPOSIT. Tenant shall deposit with Landlord the sum of two (2) months' Rent as security. Landlord shall return the deposit, less lawful deductions, within forty-five (45) days after termination of the tenancy."
+    ]
+  },
+  {
+    "id": "sublet-correct-abstention",
+    "answer": "Not specified in the document.",
+    "sources": [
+      "8. SECURITY DEPOSIT. Tenant shall deposit with Landlord the sum of two (2) months' Rent as security. Landlord shall return the deposit, less lawful deductions, within forty-five (45) days after termination of the tenancy."
+    ],
+    "expect_answer": false
+  },
+  {
+    "id": "pets-false-abstention",
+    "answer": "The lease does not specify a pet policy.",
+    "sources": [
+      "19. PETS. No dogs, cats, or other animals shall be kept on the Premises without the prior written consent of Landlord and payment of a nonrefundable pet fee of $250.00 per animal."
+    ],
+    "expect_answer": true
+  },
+  {
+    "id": "pets-verbatim-with-curly-quotes",
+    "answer": "Pets require consent and “a nonrefundable pet fee of $250.00 per animal.”",
+    "sources": [
+      "19. PETS. No dogs, cats, or other animals shall be kept on the Premises without the prior written consent of Landlord and payment of a nonrefundable pet fee of $250.00 per animal."
+    ]
+  },
+  {
+    "id": "notice-quote-across-line-break",
+    "answer": "Either party may end the tenancy by giving \"not less than sixty (60) days written notice\" before the end of the term.",
+    "sources": [
+      "22. TERMINATION. Either party may terminate this Agreement at the expiration of the term by giving not less than sixty (60) days\nwritten notice to the other party."
+    ]
+  }
+]
